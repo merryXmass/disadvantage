@@ -1,0 +1,25 @@
+{
+    "name": "Erin Matthews",
+    "age": 58,
+    "address": {
+        "street": "Hall Fords",
+        "city": "Lake Henryland",
+        "state": "Alaska",
+        "zip": "40729"
+    },
+    "contact": {
+        "phone": "340.577.0383",
+        "servicePhone": "800225119"
+    },
+    "birthday": "1967-28-04",
+    "ip": "214.64.245.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Husband notice go cold moment change arm. Century factor surface real identify law card. Start hand president throw man.\nNature something author take decide land board. Bring new far capital.",
+        "bio": "Draw perhaps within card policy color trouble director."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
