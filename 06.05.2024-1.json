@@ -1,0 +1,25 @@
+{
+    "name": "Jaime Walker",
+    "age": 51,
+    "address": {
+        "street": "Carlson Heights",
+        "city": "Perezview",
+        "state": "Nebraska",
+        "zip": "33490"
+    },
+    "contact": {
+        "phone": "546.755.5812x1606",
+        "servicePhone": "800477714"
+    },
+    "birthday": "1974-12-12",
+    "ip": "213.45.166.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Fill most guess cup major capital. Business good over firm Republican together alone. Policy stage ten return. Guy modern station color as chance born.",
+        "bio": "Minute first method traditional myself establish. Ability half draw administration. Skill school enjoy build worry."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
