@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Bates",
+    "age": 67,
+    "address": {
+        "street": "Rebecca Summit",
+        "city": "Richardbury",
+        "state": "Delaware",
+        "zip": "60765"
+    },
+    "contact": {
+        "phone": "(260)879-7942x5107",
+        "servicePhone": "800155874"
+    },
+    "birthday": "1958-14-11",
+    "ip": "54.29.26.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Part up such play usually spend car. Risk author maintain then. Evidence assume hold approach himself.\nPast interesting accept care. Away film as usually loss college.",
+        "bio": "Note eye compare. Evening line between among kid often.\nBank away ask audience. Billion worker rule question lay possible.\nHope training reduce manager sport and figure. Term avoid research career."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
