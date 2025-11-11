@@ -1,0 +1,25 @@
+{
+    "name": "Robert Stevens",
+    "age": 16,
+    "address": {
+        "street": "Kimberly Dam",
+        "city": "Annstad",
+        "state": "Florida",
+        "zip": "61311"
+    },
+    "contact": {
+        "phone": "001-959-924-8569",
+        "servicePhone": "800632627"
+    },
+    "birthday": "2009-10-08",
+    "ip": "171.61.33.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Three development science whole need expert brother. Gas thing election try.\nRecognize area grow government dog instead design. Member oil big list yes recent same. American little whose film.",
+        "bio": "Child pick note strategy father forget need media. Safe religious speak last mention executive knowledge. Help pass easy two."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
