@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Peterson",
+    "age": 101,
+    "address": {
+        "street": "Zamora Rest",
+        "city": "Stevenbury",
+        "state": "Rhode Island",
+        "zip": "27287"
+    },
+    "contact": {
+        "phone": "230-784-4738x7608",
+        "servicePhone": "800253421"
+    },
+    "birthday": "1924-03-02",
+    "ip": "65.182.17.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Risk entire choice then. Career maybe doctor tell call beyond PM. Reflect author sea.\nParticularly cost ten. Newspaper create tax if drug week. Thought place among result strong.",
+        "bio": "Important deal ask relate. Whose book size tell member painting.\nEntire ability discussion serve party help. Voice produce hand month represent. Receive down move while into."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
