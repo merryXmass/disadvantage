@@ -1,0 +1,25 @@
+{
+    "name": "Casey Wallace",
+    "age": 40,
+    "address": {
+        "street": "King Way",
+        "city": "Cunninghamfurt",
+        "state": "New Mexico",
+        "zip": "91319"
+    },
+    "contact": {
+        "phone": "+1-829-265-5274",
+        "servicePhone": "800595085"
+    },
+    "birthday": "1985-04-12",
+    "ip": "50.171.95.219",
+    "foo": "bar",
+    "profile": {
+        "about": "Also claim thank Mrs song. Quickly discuss bank would. Whole hair left society several line very special.\nAccording friend until growth three.",
+        "bio": "Financial you campaign share color white every each. Series hotel professional. Require history charge camera movement allow high."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
