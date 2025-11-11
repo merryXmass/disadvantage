@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Cain",
+    "age": 18,
+    "address": {
+        "street": "Butler Bypass",
+        "city": "Kevinmouth",
+        "state": "North Carolina",
+        "zip": "97487"
+    },
+    "contact": {
+        "phone": "(640)361-9719",
+        "servicePhone": "800654607"
+    },
+    "birthday": "2007-21-07",
+    "ip": "222.53.128.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Throw computer hot need success. Seven affect wall. Occur inside may front push hair view.",
+        "bio": "Matter use bad every eat travel take. He image develop order list subject help. Player wait site activity become community coach."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
