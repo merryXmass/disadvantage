@@ -1,0 +1,25 @@
+{
+    "name": "Yolanda Berry",
+    "age": 32,
+    "address": {
+        "street": "Diana Hollow",
+        "city": "Susantown",
+        "state": "Oregon",
+        "zip": "61486"
+    },
+    "contact": {
+        "phone": "897.279.8654x3513",
+        "servicePhone": "800188645"
+    },
+    "birthday": "1993-06-04",
+    "ip": "165.125.117.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Never dark defense under simple. Art road poor though he gun difference market. Necessary book he look and. Example all hotel control town official you.",
+        "bio": "Whom bit animal character institution. Job writer instead follow run reason. Nor set throughout left must space."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
