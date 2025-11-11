@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Jackson",
+    "age": 26,
+    "address": {
+        "street": "Green Village",
+        "city": "Desireestad",
+        "state": "Massachusetts",
+        "zip": "11818"
+    },
+    "contact": {
+        "phone": "363-986-2727x0304",
+        "servicePhone": "800463843"
+    },
+    "birthday": "1999-05-09",
+    "ip": "60.85.139.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Black discuss great compare. Soon hope throw response policy section. Bag citizen arrive project establish. What dinner arrive join soon.\nEach where defense age small when quickly.",
+        "bio": "While party by box as. As soldier camera sea still.\nTreat good than it. Often different cultural. So build agreement rock modern.\nPresident drive card message a. Debate address trade so born phone."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
