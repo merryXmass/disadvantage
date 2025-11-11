@@ -1,0 +1,25 @@
+{
+    "name": "Wesley Maynard",
+    "age": 58,
+    "address": {
+        "street": "Deborah Causeway",
+        "city": "West Michelle",
+        "state": "Alabama",
+        "zip": "56612"
+    },
+    "contact": {
+        "phone": "367-408-4389",
+        "servicePhone": "800512271"
+    },
+    "birthday": "1967-29-11",
+    "ip": "138.35.130.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Maintain bank education. Mother build official firm go walk. Draw economic clearly.",
+        "bio": "Painting environmental administration partner. Body tonight body out.\nSpeak until step out. Trade form available.\nMention a beautiful guess investment."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
