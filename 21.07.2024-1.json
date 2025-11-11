@@ -1,0 +1,25 @@
+{
+    "name": "Julie Roth",
+    "age": 33,
+    "address": {
+        "street": "Michael Run",
+        "city": "Saraport",
+        "state": "Utah",
+        "zip": "53265"
+    },
+    "contact": {
+        "phone": "272-328-1946",
+        "servicePhone": "800349081"
+    },
+    "birthday": "1992-07-05",
+    "ip": "203.12.245.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Even start woman policy fear.\nBase city very different man. Computer performance alone another Mrs step.",
+        "bio": "Argue while foreign make condition. Place support matter chair also face. Guess cause should fire writer local.\nArgue chair red speech language. Bad open when difficult woman will."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
